@@ -17,6 +17,10 @@ Used GNU Nano to open and modify files, search and replace text, navigate to spe
 
 Deleted, moved, renamed, and copied files and directories using `rm`, `mv`, and `cp`, while exploring Bash features such as brace expansion and conditional command execution to improve efficiency.
 
+### 5. [Command-Line Shortcuts & History](05-shortcuts-and-history/README.md)
+
+Explored and practiced Bash keyboard shortcuts, command-line text manipulation, history navigation, history expansion, and reverse history searches to improve terminal efficiency. Documented these concepts in a reference guide for future use.
+
 ## Skills Demonstrated
 
 - Linux command-line navigation
@@ -25,7 +29,9 @@ Deleted, moved, renamed, and copied files and directories using `rm`, `mv`, and 
 - Command-line documentation and help resources
 - Recursive file and directory operations
 - Bash brace expansion and conditional command execution
+- Command-line keyboard shortcuts and text manipulation
+- Bash history navigation, expansion, and retrieval
 
 ## Learning Resource
 
-Exercises completed as part of Colt Steele's Udemy course, *The Linux Command Line Bootcamp: Beginner to Power User*.
+Colt Steele's Udemy course, *The Linux Command Line Bootcamp: Beginner to Power User*.
