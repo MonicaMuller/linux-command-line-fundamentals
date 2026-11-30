@@ -21,6 +21,10 @@ Deleted, moved, renamed, and copied files and directories using `rm`, `mv`, and 
 
 Explored and practiced Bash keyboard shortcuts, command-line text manipulation, history navigation, history expansion, and reverse history searches to improve terminal efficiency. Documented these concepts in a reference guide for future use.
 
+### 6. [Working with Files](06-working-with-files/README.md)
+
+Viewed, navigated, searched, counted, and sorted file contents using `cat`, `less`, `wc`, `head`, `tail`, `tac`, and `sort`, while independently researching command options and interactive commands using manual pages and Google.
+
 ## Skills Demonstrated
 
 - Linux command-line navigation
@@ -31,6 +35,9 @@ Explored and practiced Bash keyboard shortcuts, command-line text manipulation, 
 - Bash brace expansion and conditional command execution
 - Command-line keyboard shortcuts and text manipulation
 - Bash history navigation, expansion, and retrieval
+- Command-line text and data processing
+- Interactive file navigation and searching
+- Numerical and field-based data sorting
 
 ## Learning Resource
 
