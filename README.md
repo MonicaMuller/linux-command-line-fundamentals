@@ -1,8 +1,8 @@
 # Linux Command-Line Fundamentals
 
-A collection of hands-on Linux exercises demonstrating foundational command-line skills, including terminal navigation, file and directory management, and text editing with GNU Nano.
+A collection of hands-on Linux exercises and reference guides demonstrating foundational command-line skills, Bash fundamentals, and independent technical problem-solving while documenting the progression of my Linux knowledge and skills.
 
-## Exercises
+## Exercises & Reference Guides
 
 ### 1. [Navigating the Terminal](01-terminal-navigation/README.md)
 Navigated the Linux file system, listed directory contents, and accessed command documentation using terminal commands.
@@ -27,17 +27,13 @@ Viewed, navigated, searched, counted, and sorted file contents using `cat`, `les
 
 ## Skills Demonstrated
 
-- Linux command-line navigation
-- File and directory management
-- Terminal-based text editing
-- Command-line documentation and help resources
-- Recursive file and directory operations
+- Linux command-line navigation and keyboard shortcuts
+- File and directory management, including recursive operations
+- Terminal-based text editing and manipulation
 - Bash brace expansion and conditional command execution
-- Command-line keyboard shortcuts and text manipulation
 - Bash history navigation, expansion, and retrieval
-- Command-line text and data processing
-- Interactive file navigation and searching
-- Numerical and field-based data sorting
+- Command-line text and data processing, including searching, counting, and sorting
+- Independent technical research and troubleshooting using command-line documentation
 
 ## Learning Resource
 
