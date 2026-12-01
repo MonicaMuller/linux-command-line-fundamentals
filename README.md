@@ -25,6 +25,10 @@ Explored and practiced Bash keyboard shortcuts, command-line text manipulation, 
 
 Viewed, navigated, searched, counted, and sorted file contents using `cat`, `less`, `wc`, `head`, `tail`, `tac`, and `sort`, while independently researching command options and interactive commands using manual pages and Google.
 
+### 7. [Redirection](https://github.com/MonicaMuller/linux_redirection_exercise)
+
+Used shell redirection operators to combine file contents, redirect sorted output, append command output to existing files, and capture error messages.
+
 ## Skills Demonstrated
 
 - Linux command-line navigation and keyboard shortcuts
@@ -33,6 +37,7 @@ Viewed, navigated, searched, counted, and sorted file contents using `cat`, `les
 - Bash brace expansion and conditional command execution
 - Bash history navigation, expansion, and retrieval
 - Command-line text and data processing, including searching, counting, and sorting
+- Shell I/O redirection, including standard input, standard output, and standard error
 - Independent technical research and troubleshooting using command-line documentation
 
 ## Learning Resource
