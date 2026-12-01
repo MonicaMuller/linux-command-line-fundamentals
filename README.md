@@ -7,21 +7,21 @@ A collection of hands-on Linux exercises and reference guides demonstrating foun
 ### 1. [Navigating the Terminal](https://github.com/MonicaMuller/linux_navigation_exercise)
 Navigated the Linux file system, listed directory contents, and accessed command documentation using terminal commands.
 
-### 2. [Making Files and Folders](02-files-and-directories/README.md)
+### 2. [Making Files and Folders](https://github.com/MonicaMuller/linux_making_files_and_folders_exercise)
 Created files, directories, and nested directory structures using Linux commands such as `touch` and `mkdir`.
 
-### 3. [GNU Nano Text Editor](03-gnu-nano/README.md)
+### 3. [GNU Nano Text Editor](https://github.com/MonicaMuller/linux_nano_exercise)
 Used GNU Nano to open and modify files, search and replace text, navigate to specific lines, save changes, and insert content from other files.
 
-### 4. [Deleting, Moving, & Copying](04-file-management/README.md)
+### 4. [Deleting, Moving, & Copying](https://github.com/MonicaMuller/linux_rm_mv_cp_exercise)
 
 Deleted, moved, renamed, and copied files and directories using `rm`, `mv`, and `cp`, while exploring Bash features such as brace expansion and conditional command execution to improve efficiency.
 
-### 5. [Command-Line Shortcuts & History](05-shortcuts-and-history/README.md)
+### 5. [Command-Line Shortcuts & History](https://github.com/MonicaMuller/linux_shortcuts_and_history)
 
 Explored and practiced Bash keyboard shortcuts, command-line text manipulation, history navigation, history expansion, and reverse history searches to improve terminal efficiency. Documented these concepts in a reference guide for future use.
 
-### 6. [Working with Files](06-working-with-files/README.md)
+### 6. [Working with Files](https://github.com/MonicaMuller/linux_working_with_files_exercise)
 
 Viewed, navigated, searched, counted, and sorted file contents using `cat`, `less`, `wc`, `head`, `tail`, `tac`, and `sort`, while independently researching command options and interactive commands using manual pages and Google.
 
