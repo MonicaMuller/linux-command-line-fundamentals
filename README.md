@@ -4,7 +4,7 @@ A collection of hands-on Linux exercises and reference guides demonstrating foun
 
 ## Exercises & Reference Guides
 
-### 1. [Navigating the Terminal](01-terminal-navigation/README.md)
+### 1. [Navigating the Terminal](https://github.com/MonicaMuller/linux_navigation_exercise)
 Navigated the Linux file system, listed directory contents, and accessed command documentation using terminal commands.
 
 ### 2. [Making Files and Folders](02-files-and-directories/README.md)
