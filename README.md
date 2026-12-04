@@ -29,6 +29,10 @@ Viewed, navigated, searched, counted, and sorted file contents using `cat`, `les
 
 Used shell redirection operators to combine file contents, redirect sorted output, append command output to existing files, and capture error messages.
 
+### 8. [Piping](https://github.com/MonicaMuller/linux_piping_exercise)
+
+Used shell pipelines to combine Linux commands, count directory entries, sort and transform text, extract specific lines, and redirect processed output into new files.
+
 ## Skills Demonstrated
 
 - Linux command-line navigation and keyboard shortcuts
@@ -36,8 +40,8 @@ Used shell redirection operators to combine file contents, redirect sorted outpu
 - Terminal-based text editing and manipulation
 - Bash brace expansion and conditional command execution
 - Bash history navigation, expansion, and retrieval
-- Command-line text and data processing, including searching, counting, and sorting
-- Shell I/O redirection, including standard input, standard output, and standard error
+- Command-line text and data processing, including searching, counting, sorting, character transformation, and line extraction
+- Shell pipelines and I/O redirection, including standard input, standard output, and standard error
 - Independent technical research and troubleshooting using command-line documentation
 
 ## Learning Resource
