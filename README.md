@@ -33,12 +33,16 @@ Used shell redirection operators to combine file contents, redirect sorted outpu
 
 Used shell pipelines to combine Linux commands, count directory entries, sort and transform text, extract specific lines, and redirect processed output into new files.
 
+### 9. [Expansion](https://github.com/MonicaMuller/linux_expansion_exercise)
+
+Used brace expansion, wildcard expansion (globbing), and command substitution to efficiently create files, generate dynamic filenames, build nested directory structures, and manage multiple files based on filename patterns.
+
 ## Skills Demonstrated
 
 - Linux command-line navigation and keyboard shortcuts
 - File and directory management, including recursive operations
 - Terminal-based text editing and manipulation
-- Bash brace expansion and conditional command execution
+- Bash brace expansion, globbing, command substitution, and conditional command execution
 - Bash history navigation, expansion, and retrieval
 - Command-line text and data processing, including searching, counting, sorting, character transformation, and line extraction
 - Shell pipelines and I/O redirection, including standard input, standard output, and standard error
