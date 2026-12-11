@@ -37,10 +37,15 @@ Used shell pipelines to combine Linux commands, count directory entries, sort an
 
 Used brace expansion, wildcard expansion (globbing), and command substitution to efficiently create files, generate dynamic filenames, build nested directory structures, and manage multiple files based on filename patterns.
 
+### 10. [Find](https://github.com/MonicaMuller/linux_find_exercise)
+
+Used `find` to locate and count files based on filename patterns, capitalization, file type, size, and modification timestamps, while combining multiple search criteria and processing results through shell pipelines.
+
 ## Skills Demonstrated
 
 - Linux command-line navigation and keyboard shortcuts
 - File and directory management, including recursive operations
+- File searching and filtering based on filename patterns, file type, size, and modification timestamps
 - Terminal-based text editing and manipulation
 - Bash brace expansion, globbing, command substitution, and conditional command execution
 - Bash history navigation, expansion, and retrieval
